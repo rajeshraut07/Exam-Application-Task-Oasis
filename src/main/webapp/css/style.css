@@ -1,0 +1,80 @@
+
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Center Card Layout */
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Headings */
+h2, h3 {
+    text-align: center;
+    color: #444;
+}
+
+/* Buttons */
+button, a.btn {
+    display: inline-block;
+    background: #667eea;
+    color: white;
+    padding: 10px 15px;
+    margin: 10px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover, a.btn:hover {
+    background: #5a67d8;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+
+/* Question Card */
+.question {
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+/* Timer */
+#timer {
+    font-weight: bold;
+    color: red;
+    font-size: 18px;
+}
+
+
+
+form {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 10px;
+}
+
+input, button {
+    margin: 10px;
+    padding: 10px;
+    width: 90%;
+}
